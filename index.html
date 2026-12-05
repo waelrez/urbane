@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>URBAN DRIVE — Open World</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="loading">
+    <div class="load-brand">URBAN<span> DRIVE</span></div>
+    <div class="load-sub">OPEN WORLD • BROWSER EDITION</div>
+    <div class="load-track"><div id="load-bar"></div></div>
+    <div id="load-status">Preparing the city...</div>
+    <div class="load-tip">Tip: Press E near your car to enter or leave it.</div>
+  </div>
+
+  <main id="menu" class="screen">
+    <div class="menu-shade"></div>
+    <div class="menu-content">
+      <div class="eyebrow">A SMALL OPEN-WORLD EXPERIMENT</div>
+      <h1>URBAN<br><span>DRIVE</span></h1>
+      <p>Explore the city. Take the wheel. Make your own story.</p>
+      <button id="start-button">START GAME</button>
+      <div class="menu-foot">THIRD PERSON · LOW-END PC MODE</div>
+    </div>
+  </main>
+
+  <div id="hud" class="hidden">
+    <div class="hud-top">
+      <div class="brand-small">URBAN<span> DRIVE</span></div>
+      <div class="location"><span class="dot"></span> DOWNTOWN DISTRICT</div>
+    </div>
+    <div class="mission">
+      <div class="mission-kicker">CURRENT ACTIVITY</div>
+      <strong id="activity">Explore the city</strong>
+      <small id="activity-help">Walk to your car and press E to drive.</small>
+    </div>
+    <div class="speed-box hidden" id="speed-box">
+      <span>SPEED</span><strong id="speed">000</strong><small>KM/H</small>
+    </div>
+    <div class="controls">
+      <b>CONTROLS</b>
+      <span><kbd>W A S D</kbd> Move / Drive</span>
+      <span><kbd>SHIFT</kbd> Run</span>
+      <span><kbd>SPACE</kbd> Jump / Handbrake</span>
+      <span><kbd>E</kbd> Enter / Exit car</span>
+      <span><kbd>Mouse</kbd> Look around</span>
+      <span><kbd>ESC</kbd> Pause</span>
+    </div>
+    <div id="crosshair"></div>
+    <div id="pause" class="pause hidden">
+      <div class="pause-card">
+        <div class="eyebrow">GAME PAUSED</div>
+        <h2>Take a break.</h2>
+        <button id="resume-button">RESUME</button>
+        <button id="menu-button" class="secondary">MAIN MENU</button>
+      </div>
+    </div>
+    <div id="toast"></div>
+  </div>
+  <script type="module" src="./js/game.js"></script>
+</body>
+</html>
